@@ -1,0 +1,632 @@
+[
+  {
+    "username": "demo",
+    "activity": "login",
+    "details": "Successful login",
+    "timestamp": "2026-02-02T13:22:59.574757"
+  },
+  {
+    "username": "Nancy",
+    "activity": "registration",
+    "details": "New user registered",
+    "timestamp": "2026-02-02T16:13:53.020208"
+  },
+  {
+    "username": "Nancy",
+    "activity": "login",
+    "details": "Successful login",
+    "timestamp": "2026-02-02T16:14:32.267595"
+  },
+  {
+    "username": "Nancy",
+    "activity": "analysis",
+    "details": "Analyzed 40 articles",
+    "timestamp": "2026-02-02T16:15:18.699562"
+  },
+  {
+    "username": "Nancy",
+    "activity": "login",
+    "details": "Successful login",
+    "timestamp": "2026-02-02T16:41:10.145448"
+  },
+  {
+    "username": "Nancy",
+    "activity": "analysis",
+    "details": "Analyzed 40 articles",
+    "timestamp": "2026-02-02T16:41:40.984083"
+  },
+  {
+    "username": "Nancy",
+    "activity": "bert_analysis",
+    "details": "Ran BERT analysis on 40 articles using distilbert",
+    "timestamp": "2026-02-02T16:42:18.215504"
+  },
+  {
+    "username": "Nancy",
+    "activity": "login",
+    "details": "Successful login",
+    "timestamp": "2026-02-03T12:12:14.699792"
+  },
+  {
+    "username": "Nancy",
+    "activity": "login",
+    "details": "Successful login",
+    "timestamp": "2026-02-03T12:13:42.005054"
+  },
+  {
+    "username": "Nancy",
+    "activity": "analysis",
+    "details": "Analyzed 40 articles",
+    "timestamp": "2026-02-03T12:14:33.201441"
+  },
+  {
+    "username": "Nancy",
+    "activity": "analysis",
+    "details": "Analyzed 40 articles",
+    "timestamp": "2026-02-03T12:14:51.185178"
+  },
+  {
+    "username": "Nancy",
+    "activity": "bert_analysis",
+    "details": "Ran BERT analysis on 40 articles using distilbert",
+    "timestamp": "2026-02-03T12:15:23.938516"
+  },
+  {
+    "username": "Nancy",
+    "activity": "login",
+    "details": "Successful login",
+    "timestamp": "2026-02-03T12:21:08.756415"
+  },
+  {
+    "username": "Nancy",
+    "activity": "analysis",
+    "details": "Analyzed 40 articles",
+    "timestamp": "2026-02-03T12:22:28.613029"
+  },
+  {
+    "username": "Nancy",
+    "activity": "bert_analysis",
+    "details": "Ran BERT analysis on 40 articles using distilbert",
+    "timestamp": "2026-02-03T12:22:40.979344"
+  },
+  {
+    "username": "Nancy",
+    "activity": "analysis",
+    "details": "Analyzed 40 articles",
+    "timestamp": "2026-02-03T12:25:35.998297"
+  },
+  {
+    "username": "Nancy",
+    "activity": "login",
+    "details": "Successful login",
+    "timestamp": "2026-02-03T14:13:31.055567"
+  },
+  {
+    "username": "Nancy",
+    "activity": "analysis",
+    "details": "Analyzed 40 articles",
+    "timestamp": "2026-02-03T14:14:20.286221"
+  },
+  {
+    "username": "Nancy",
+    "activity": "analysis",
+    "details": "Analyzed 40 articles",
+    "timestamp": "2026-02-03T14:16:43.368618"
+  },
+  {
+    "username": "Nancy",
+    "activity": "login",
+    "details": "Successful login",
+    "timestamp": "2026-02-03T14:27:45.883783"
+  },
+  {
+    "username": "demo",
+    "activity": "login",
+    "details": "Successful login",
+    "timestamp": "2026-02-03T14:28:48.883163"
+  },
+  {
+    "username": "Nancy",
+    "activity": "login",
+    "details": "Successful login",
+    "timestamp": "2026-02-03T14:37:33.429432"
+  },
+  {
+    "username": "Nancy",
+    "activity": "login",
+    "details": "Successful login",
+    "timestamp": "2026-02-03T14:45:54.859148"
+  },
+  {
+    "username": "Nancy",
+    "activity": "login",
+    "details": "Successful login",
+    "timestamp": "2026-02-03T14:51:45.187661"
+  },
+  {
+    "username": "Nancy",
+    "activity": "login",
+    "details": "Successful login",
+    "timestamp": "2026-02-03T14:55:16.790094"
+  },
+  {
+    "username": "Nancy",
+    "activity": "scrape_news",
+    "details": "Scraped 15 articles for 'ugc'",
+    "timestamp": "2026-02-03T14:55:52.162133"
+  },
+  {
+    "username": "Nancy",
+    "activity": "analysis",
+    "details": "Analyzed 15 articles",
+    "timestamp": "2026-02-03T14:56:51.084768"
+  },
+  {
+    "username": "Nancy",
+    "activity": "bert_analysis",
+    "details": "Ran BERT analysis on 15 articles using distilbert",
+    "timestamp": "2026-02-03T14:57:14.780385"
+  },
+  {
+    "username": "Nancy",
+    "activity": "login",
+    "details": "Successful login",
+    "timestamp": "2026-02-03T15:08:43.793014"
+  },
+  {
+    "username": "Nancy",
+    "activity": "scrape_news",
+    "details": "Scraped 50 articles for 'bhopal water case'",
+    "timestamp": "2026-02-03T15:09:58.026840"
+  },
+  {
+    "username": "Nancy",
+    "activity": "analysis",
+    "details": "Analyzed 50 articles",
+    "timestamp": "2026-02-03T15:10:12.256535"
+  },
+  {
+    "username": "Nancy",
+    "activity": "bert_analysis",
+    "details": "Ran BERT analysis on 50 articles using distilbert",
+    "timestamp": "2026-02-03T15:12:51.005991"
+  },
+  {
+    "username": "Nancy",
+    "activity": "bert_analysis",
+    "details": "Ran BERT analysis on 50 articles using roberta",
+    "timestamp": "2026-02-03T15:15:08.632788"
+  },
+  {
+    "username": "Nancy",
+    "activity": "login",
+    "details": "Successful login",
+    "timestamp": "2026-02-06T16:01:23.088881"
+  },
+  {
+    "username": "Nancy",
+    "activity": "scrape_news",
+    "details": "Scraped 50 articles for 'bhopal water case'",
+    "timestamp": "2026-02-06T16:02:45.970375"
+  },
+  {
+    "username": "Nancy",
+    "activity": "analysis",
+    "details": "Analyzed 50 articles",
+    "timestamp": "2026-02-06T16:03:19.437730"
+  },
+  {
+    "username": "Nancy",
+    "activity": "bert_analysis",
+    "details": "Ran BERT analysis on 50 articles using roberta",
+    "timestamp": "2026-02-06T16:06:09.448961"
+  },
+  {
+    "username": "Nancy",
+    "activity": "analysis",
+    "details": "Analyzed 50 articles",
+    "timestamp": "2026-02-06T16:18:44.049399"
+  },
+  {
+    "username": "Nancy",
+    "activity": "login",
+    "details": "Successful login",
+    "timestamp": "2026-02-07T15:15:08.505103"
+  },
+  {
+    "username": "Nancy",
+    "activity": "logout",
+    "details": "User logged out",
+    "timestamp": "2026-02-07T15:15:13.649238"
+  },
+  {
+    "username": "Nancy",
+    "activity": "login",
+    "details": "Successful login",
+    "timestamp": "2026-02-07T15:16:05.571473"
+  },
+  {
+    "username": "Nancy",
+    "activity": "scrape_news",
+    "details": "Scraped 15 articles for 'bhopal water case'",
+    "timestamp": "2026-02-07T15:16:51.043909"
+  },
+  {
+    "username": "Nancy",
+    "activity": "analysis",
+    "details": "Analyzed 15 articles",
+    "timestamp": "2026-02-07T15:17:19.136200"
+  },
+  {
+    "username": "Nancy",
+    "activity": "bert_analysis",
+    "details": "Ran BERT analysis on 15 articles using distilbert",
+    "timestamp": "2026-02-07T15:20:30.304100"
+  },
+  {
+    "username": "Nancy",
+    "activity": "login",
+    "details": "Successful login",
+    "timestamp": "2026-02-13T12:55:31.930227"
+  },
+  {
+    "username": "Nancy",
+    "activity": "scrape_news",
+    "details": "Scraped 50 articles for 'bhopal water case'",
+    "timestamp": "2026-02-13T12:57:36.514161"
+  },
+  {
+    "username": "Nancy",
+    "activity": "analysis",
+    "details": "Analyzed 50 articles",
+    "timestamp": "2026-02-13T12:57:55.905187"
+  },
+  {
+    "username": "Nancy",
+    "activity": "bert_analysis",
+    "details": "Ran BERT analysis on 50 articles using distilbert",
+    "timestamp": "2026-02-13T13:02:00.166195"
+  },
+  {
+    "username": "demo",
+    "activity": "login",
+    "details": "Demo login",
+    "timestamp": "2026-03-17T09:35:59.767002"
+  },
+  {
+    "username": "demo",
+    "activity": "analysis",
+    "details": "Analyzed 50 articles",
+    "timestamp": "2026-03-17T09:36:25.659715"
+  },
+  {
+    "username": "demo",
+    "activity": "bert_analysis",
+    "details": "Ran BERT analysis on 50 articles using distilbert",
+    "timestamp": "2026-03-17T09:38:04.808024"
+  },
+  {
+    "username": "admin",
+    "activity": "login",
+    "details": "Successful login",
+    "timestamp": "2026-03-17T10:02:04.405384"
+  },
+  {
+    "username": "admin",
+    "activity": "analysis",
+    "details": "Analyzed 40 articles",
+    "timestamp": "2026-03-17T10:02:55.180188"
+  },
+  {
+    "username": "admin",
+    "activity": "bert_analysis",
+    "details": "Ran BERT analysis on 40 articles using roberta",
+    "timestamp": "2026-03-17T10:04:13.307679"
+  },
+  {
+    "username": "admin",
+    "activity": "logout",
+    "details": "User logged out",
+    "timestamp": "2026-03-17T10:05:06.601157"
+  },
+  {
+    "username": "demo",
+    "activity": "login",
+    "details": "Demo login",
+    "timestamp": "2026-03-17T10:13:43.889466"
+  },
+  {
+    "username": "demo",
+    "activity": "scrape_news",
+    "details": "Scraped 34 articles for 'cylinder shortage'",
+    "timestamp": "2026-03-17T10:14:27.389611"
+  },
+  {
+    "username": "demo",
+    "activity": "analysis",
+    "details": "Analyzed 34 articles",
+    "timestamp": "2026-03-17T10:14:46.244680"
+  },
+  {
+    "username": "demo",
+    "activity": "bert_analysis",
+    "details": "Ran BERT analysis on 34 articles using distilbert",
+    "timestamp": "2026-03-17T10:15:40.161217"
+  },
+  {
+    "username": "demo",
+    "activity": "login",
+    "details": "Demo login",
+    "timestamp": "2026-03-17T10:21:07.916909"
+  },
+  {
+    "username": "demo",
+    "activity": "comparison",
+    "details": "Compared 'Dataset A' (40 articles) vs 'Dataset B' (34 articles)",
+    "timestamp": "2026-03-17T10:21:35.668712"
+  },
+  {
+    "username": "demo",
+    "activity": "login",
+    "details": "Demo login",
+    "timestamp": "2026-03-17T11:55:11.060660"
+  },
+  {
+    "username": "demo",
+    "activity": "analysis",
+    "details": "Analyzed 40 articles",
+    "timestamp": "2026-03-17T11:55:47.339364"
+  },
+  {
+    "username": "demo",
+    "activity": "comparison",
+    "details": "Compared 'Dataset A' (50) vs 'Dataset B' (40)",
+    "timestamp": "2026-03-17T11:56:26.105802"
+  },
+  {
+    "username": "demo",
+    "activity": "comparison",
+    "details": "Compared 'Dataset A' (50) vs 'Dataset B' (40)",
+    "timestamp": "2026-03-17T11:56:58.636244"
+  },
+  {
+    "username": "demo",
+    "activity": "login",
+    "details": "Demo login",
+    "timestamp": "2026-03-17T11:59:50.877517"
+  },
+  {
+    "username": "demo",
+    "activity": "analysis",
+    "details": "Analyzed 40 articles",
+    "timestamp": "2026-03-17T12:00:26.731350"
+  },
+  {
+    "username": "demo",
+    "activity": "analysis",
+    "details": "Analyzed 40 articles",
+    "timestamp": "2026-03-17T12:00:57.034853"
+  },
+  {
+    "username": "demo",
+    "activity": "analysis",
+    "details": "Analyzed 40 articles",
+    "timestamp": "2026-03-17T12:01:01.017349"
+  },
+  {
+    "username": "demo",
+    "activity": "bert_analysis",
+    "details": "Ran BERT analysis on 40 articles using finbert",
+    "timestamp": "2026-03-17T12:02:34.897424"
+  },
+  {
+    "username": "demo",
+    "activity": "comparison",
+    "details": "Compared 'Dataset A' (40) vs 'Dataset B' (50)",
+    "timestamp": "2026-03-17T12:03:34.144669"
+  },
+  {
+    "username": "demo",
+    "activity": "login",
+    "details": "Demo login",
+    "timestamp": "2026-03-17T12:10:36.827433"
+  },
+  {
+    "username": "demo",
+    "activity": "scrape_news",
+    "details": "Scraped 50 articles for 'Artificial Intelligence'",
+    "timestamp": "2026-03-17T12:11:06.270689"
+  },
+  {
+    "username": "demo",
+    "activity": "analysis",
+    "details": "Analyzed 50 articles",
+    "timestamp": "2026-03-17T12:11:49.937599"
+  },
+  {
+    "username": "demo",
+    "activity": "bert_analysis",
+    "details": "Ran BERT analysis on 50 articles using distilbert",
+    "timestamp": "2026-03-17T12:12:37.632635"
+  },
+  {
+    "username": "demo",
+    "activity": "comparison",
+    "details": "Compared 'Dataset A' (40) vs 'Dataset B' (50)",
+    "timestamp": "2026-03-17T12:13:27.301067"
+  },
+  {
+    "username": "demo",
+    "activity": "login",
+    "details": "Demo login",
+    "timestamp": "2026-03-17T12:21:07.138889"
+  },
+  {
+    "username": "demo",
+    "activity": "scrape_news",
+    "details": "Scraped 70 articles for 'cylinder shortage'",
+    "timestamp": "2026-03-17T12:22:54.430385"
+  },
+  {
+    "username": "demo",
+    "activity": "analysis",
+    "details": "Analyzed 70 articles",
+    "timestamp": "2026-03-17T12:23:05.402747"
+  },
+  {
+    "username": "demo",
+    "activity": "bert_analysis",
+    "details": "Ran BERT analysis on 70 articles using distilbert",
+    "timestamp": "2026-03-17T12:23:59.767318"
+  },
+  {
+    "username": "demo",
+    "activity": "comparison",
+    "details": "Compared 'Dataset A' (40) vs 'Dataset B' (50)",
+    "timestamp": "2026-03-17T12:24:19.991996"
+  },
+  {
+    "username": "demo",
+    "activity": "logout",
+    "details": "User logged out",
+    "timestamp": "2026-03-17T12:24:42.891545"
+  },
+  {
+    "username": "Nancy_12",
+    "activity": "registration",
+    "details": "New user registered",
+    "timestamp": "2026-03-17T22:19:19.962503"
+  },
+  {
+    "username": "Nancy_12",
+    "activity": "login",
+    "details": "Successful login",
+    "timestamp": "2026-03-17T22:19:54.660937"
+  },
+  {
+    "username": "Nancy_12",
+    "activity": "analysis",
+    "details": "Analyzed 34 articles",
+    "timestamp": "2026-03-17T22:20:27.618431"
+  },
+  {
+    "username": "Nancy_12",
+    "activity": "scrape_news",
+    "details": "Scraped 135 articles for 'cylinder shortage'",
+    "timestamp": "2026-03-17T22:21:09.428797"
+  },
+  {
+    "username": "Nancy_12",
+    "activity": "analysis",
+    "details": "Analyzed 135 articles",
+    "timestamp": "2026-03-17T22:21:47.106066"
+  },
+  {
+    "username": "Nancy_12",
+    "activity": "login",
+    "details": "Successful login",
+    "timestamp": "2026-03-18T13:52:24.774354"
+  },
+  {
+    "username": "Nancy_12",
+    "activity": "comparison",
+    "details": "Compared 'Dataset A' (40) vs 'Dataset B' (50)",
+    "timestamp": "2026-03-18T13:53:20.372345"
+  },
+  {
+    "username": "Nancy_12",
+    "activity": "logout",
+    "details": "User logged out",
+    "timestamp": "2026-03-18T13:55:59.254689"
+  },
+  {
+    "username": "Nancy_12",
+    "activity": "login",
+    "details": "Successful login",
+    "timestamp": "2026-03-18T13:56:12.866833"
+  },
+  {
+    "username": "Nancy_12",
+    "activity": "scrape_news",
+    "details": "Scraped 74 articles for 'cylinder shortage'",
+    "timestamp": "2026-03-18T13:58:38.604804"
+  },
+  {
+    "username": "Nancy_12",
+    "activity": "analysis",
+    "details": "Analyzed 74 articles",
+    "timestamp": "2026-03-18T13:59:01.661128"
+  },
+  {
+    "username": "Nancy_12",
+    "activity": "analysis",
+    "details": "Analyzed 74 articles",
+    "timestamp": "2026-03-18T14:01:21.002263"
+  },
+  {
+    "username": "Nancy_12",
+    "activity": "bert_analysis",
+    "details": "Ran BERT analysis on 74 articles using distilbert",
+    "timestamp": "2026-03-18T14:02:12.289357"
+  },
+  {
+    "username": "Nancy_12",
+    "activity": "comparison",
+    "details": "Compared 'Dataset A' (40) vs 'Dataset B' (50)",
+    "timestamp": "2026-03-18T14:02:56.587367"
+  },
+  {
+    "username": "Nancy_12",
+    "activity": "logout",
+    "details": "User logged out",
+    "timestamp": "2026-03-18T14:03:54.937420"
+  },
+  {
+    "username": "Nancy_12",
+    "activity": "login",
+    "details": "Successful login",
+    "timestamp": "2026-03-18T22:01:38.847662"
+  },
+  {
+    "username": "Nancy_12",
+    "activity": "scrape_news",
+    "details": "Scraped 100 articles for 'cylinder shortage'",
+    "timestamp": "2026-03-18T22:02:37.128619"
+  },
+  {
+    "username": "Nancy_12",
+    "activity": "analysis",
+    "details": "Analyzed 100 articles",
+    "timestamp": "2026-03-18T22:03:02.424938"
+  },
+  {
+    "username": "Nancy_12",
+    "activity": "bert_analysis",
+    "details": "Ran BERT analysis on 100 articles using distilbert",
+    "timestamp": "2026-03-18T22:06:49.456507"
+  },
+  {
+    "username": "Nancy_12",
+    "activity": "comparison",
+    "details": "Compared 'Dataset A' (100) vs 'Dataset B' (135)",
+    "timestamp": "2026-03-18T22:08:30.353398"
+  },
+  {
+    "username": "Nancy_12",
+    "activity": "logout",
+    "details": "User logged out",
+    "timestamp": "2026-03-18T22:09:52.572242"
+  },
+  {
+    "username": "demo",
+    "activity": "login",
+    "details": "Demo login",
+    "timestamp": "2026-03-19T10:31:32.177535"
+  },
+  {
+    "username": "demo",
+    "activity": "analysis",
+    "details": "Analyzed 100 articles",
+    "timestamp": "2026-03-19T10:33:08.938801"
+  }
+]

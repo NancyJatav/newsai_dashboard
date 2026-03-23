@@ -1,0 +1,30 @@
+{
+  "admin": {
+    "password": "240be518fabd2724ddb6f04eeb1da5967448d7e831c08c8fa822809f74c720a9",
+    "name": "Administrator",
+    "email": "admin@newsanalytics.com",
+    "role": "admin",
+    "created_at": "2026-02-02T13:19:16.707995"
+  },
+  "demo": {
+    "password": "d3ad9315b7be5dd53b31a273b3b3aba5defe700808305aa16a3062b76658a791",
+    "name": "Demo User",
+    "email": "demo@newsanalytics.com",
+    "role": "user",
+    "created_at": "2026-02-02T13:19:16.707995"
+  },
+  "Nancy": {
+    "password": "0ac1791d3beb029a062ab2cce9a78e367164921ee9e43cc9490984bc2175dc91",
+    "name": "Nancy Jatav",
+    "email": "nancyjatav371@gmail.com",
+    "role": "user",
+    "created_at": "2026-02-02T16:13:52.992583"
+  },
+  "Nancy_12": {
+    "password": "db002e18a704685928f5814fae7ef3fa481239bd36c67470647dc992785f0ffd",
+    "name": "Nancy Jatav",
+    "email": "nancyjatav371@gmail.com",
+    "role": "user",
+    "created_at": "2026-03-17T22:19:19.863300"
+  }
+}
