@@ -628,5 +628,23 @@
     "activity": "analysis",
     "details": "Analyzed 100 articles",
     "timestamp": "2026-03-19T10:33:08.938801"
+  },
+  {
+    "username": "Nancy_12",
+    "activity": "login",
+    "details": "Successful login",
+    "timestamp": "2026-03-23T12:49:34.947028"
+  },
+  {
+    "username": "Nancy_12",
+    "activity": "comparison",
+    "details": "Compared 'Dataset A' (100) vs 'Dataset B' (135)",
+    "timestamp": "2026-03-23T12:50:08.804854"
+  },
+  {
+    "username": "Nancy_12",
+    "activity": "logout",
+    "details": "User logged out",
+    "timestamp": "2026-03-23T12:50:42.653575"
   }
 ]
