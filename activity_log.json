@@ -646,5 +646,11 @@
     "activity": "logout",
     "details": "User logged out",
     "timestamp": "2026-03-23T12:50:42.653575"
+  },
+  {
+    "username": "Nancy_12",
+    "activity": "login",
+    "details": "Successful login",
+    "timestamp": "2026-04-01T13:40:32.548261"
   }
 ]
