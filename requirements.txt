@@ -13,6 +13,5 @@ scikit-learn==1.4.0
 scipy==1.12.0
 nltk==3.8.1
 transformers==4.38.0
-sentencepiece==0.1.99
 python-dateutil==2.8.2
 pytz==2024.1

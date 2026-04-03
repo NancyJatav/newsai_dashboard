@@ -1,0 +1,12 @@
+services:
+  - type: web
+    name: newsai-dashboard
+    runtime: python
+    buildCommand: "./build.sh"
+    startCommand: "streamlit run bert_analysis_dashboard.py --server.port=$PORT --server.address=0.0.0.0 --server.headless=true"
+    envVars:
+      - key: PYTHONUNBUFFERED
+        value: "1"
+      - key: PORT
+        value: "10000"
+    plan: free
